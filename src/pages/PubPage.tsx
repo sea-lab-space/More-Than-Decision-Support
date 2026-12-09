@@ -174,9 +174,21 @@ export default function PubPage() {
 
         {/* Lab Footer */}
         <footer className="w-full mt-5 flex justify-between items-center py-6">
-          <a href="https://sea-lab.space/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground text-sm hover:underline">
-            © SEA Lab 2026
-          </a>
+          <div>
+            <a href="https://sea-lab.space/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground text-sm hover:underline">
+              © SEA Lab 2026
+            </a>
+            <p className="text-muted-foreground text-sm">
+              From the{" "}
+              <a href="https://sea-lab.space/" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                SEA Lab at Columbia University
+              </a>
+              {" · "}
+              <a href="https://sea-lab.space/publication/cao-more-2026/" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                Paper page on the lab site
+              </a>
+            </p>
+          </div>
           <img src={seaLabLogo} alt="SEA Lab Logo" className="h-16" />
         </footer>
       </div>
